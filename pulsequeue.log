@@ -1,0 +1,86 @@
+[2026-03-30 21:08:13] [INFO]  [Worker 1] Job 1 (EMAIL, P1) -> RUNNING
+[2026-03-30 21:08:13] [INFO]  [Worker 2] Job 2 (EMAIL, P1) -> RUNNING
+[2026-03-30 21:08:13] [INFO]  [Main] PulseQueue started; commands: status, pause, resume, quit
+[2026-03-30 21:08:13] [INFO]  [Worker 3] Job 3 (EMAIL, P1) -> RUNNING
+[2026-03-30 21:08:13] [INFO]  [Worker 4] Job 4 (EMAIL, P1) -> RUNNING
+[2026-03-30 21:08:14] [INFO]  [Worker 3] Job 3 (EMAIL, P1) -> DONE (231ms)
+[2026-03-30 21:08:14] [INFO]  [Worker 3] Job 10 (EXPORT, P5) -> RUNNING
+[2026-03-30 21:08:14] [INFO]  [Worker 1] Job 1 (EMAIL, P1) -> DONE (318ms)
+[2026-03-30 21:08:14] [INFO]  [Worker 1] Job 11 (EXPORT, P5) -> RUNNING
+[2026-03-30 21:08:14] [INFO]  [Worker 2] Job 2 (EMAIL, P1) -> DONE (333ms)
+[2026-03-30 21:08:14] [INFO]  [Worker 2] Job 12 (EXPORT, P5) -> RUNNING
+[2026-03-30 21:08:14] [INFO]  [Worker 4] Job 4 (EMAIL, P1) -> DONE (651ms)
+[2026-03-30 21:08:14] [INFO]  [Worker 4] Job 6 (REPORT, P3) -> RUNNING
+[2026-03-30 21:08:14] [INFO]  [Worker 3] Job 10 (EXPORT, P5) -> DONE (430ms)
+[2026-03-30 21:08:14] [INFO]  [Worker 3] Job 7 (REPORT, P3) -> RUNNING
+[2026-03-30 21:08:14] [INFO]  [Worker 1] Job 11 (EXPORT, P5) -> DONE (610ms)
+[2026-03-30 21:08:14] [INFO]  [Worker 1] Job 8 (REPORT, P3) -> RUNNING
+[2026-03-30 21:08:14] [WARN]  [Worker 3] Job 7 (REPORT, P3) -> FAILED (retry 1/2)
+[2026-03-30 21:08:14] [INFO]  [Worker 3] Job 7 (REPORT, P3) -> RUNNING
+[2026-03-30 21:08:14] [INFO]  [Worker 2] Job 12 (EXPORT, P5) -> DONE (640ms)
+[2026-03-30 21:08:14] [INFO]  [Worker 2] Job 9 (REPORT, P3) -> RUNNING
+[2026-03-30 21:08:15] [INFO]  [Worker 2] Job 9 (REPORT, P3) -> DONE (327ms)
+[2026-03-30 21:08:15] [INFO]  [Worker 2] Job 16 (REPORT, P4) -> RUNNING
+[2026-03-30 21:08:15] [INFO]  [Worker 4] Job 6 (REPORT, P3) -> DONE (700ms)
+[2026-03-30 21:08:15] [INFO]  [Worker 4] Job 13 (NOTIFY, P2) -> RUNNING
+[2026-03-30 21:08:15] [INFO]  [Worker 1] Job 8 (REPORT, P3) -> DONE (671ms)
+[2026-03-30 21:08:15] [INFO]  [Worker 1] Job 14 (NOTIFY, P2) -> RUNNING
+[2026-03-30 21:08:15] [INFO]  [Worker 3] Job 7 (REPORT, P3) -> DONE (673ms)
+[2026-03-30 21:08:15] [INFO]  [Worker 3] Job 15 (NOTIFY, P2) -> RUNNING
+[2026-03-30 21:08:15] [INFO]  [Worker 3] Job 15 (NOTIFY, P2) -> DONE (247ms)
+[2026-03-30 21:08:15] [INFO]  [Worker 3] Job 5 (EMAIL, P1) -> RUNNING
+[2026-03-30 21:08:15] [INFO]  [Worker 4] Job 13 (NOTIFY, P2) -> DONE (607ms)
+[2026-03-30 21:08:16] [INFO]  [Worker 4] Job 17 (EXPORT, P5) -> RUNNING
+[2026-03-30 21:08:16] [INFO]  [Worker 2] Job 16 (REPORT, P4) -> DONE (764ms)
+[2026-03-30 21:08:16] [INFO]  [Worker 3] Job 5 (EMAIL, P1) -> DONE (280ms)
+[2026-03-30 21:08:16] [WARN]  [Worker 1] Job 14 (NOTIFY, P2) -> FAILED (retry 1/3)
+[2026-03-30 21:08:16] [INFO]  [Worker 1] Job 14 (NOTIFY, P2) -> RUNNING
+[2026-03-30 21:08:16] [INFO]  [Worker 1] Job 14 (NOTIFY, P2) -> DONE (412ms)
+[2026-03-30 21:08:16] [INFO]  [Worker 4] Job 17 (EXPORT, P5) -> DONE (691ms)
+[2026-03-30 21:08:16] [INFO]  [Worker 3] Job 18 (NOTIFY, P2) -> RUNNING
+[2026-03-30 21:08:17] [INFO]  [Worker 3] Job 18 (NOTIFY, P2) -> DONE (553ms)
+[2026-03-30 21:08:19] [INFO]  [Main] Queue paused
+[2026-03-30 21:08:19] [INFO]  [Main] Queue resumed
+[2026-03-30 21:08:19] [INFO]  [Main] Shutdown requested
+[2026-03-30 21:09:21] [INFO]  [Main] PulseQueue starting
+[2026-03-30 21:09:21] [INFO]  [Worker 1] Job 1 (EMAIL, P1) -> RUNNING
+[2026-03-30 21:09:21] [INFO]  [Worker 2] Job 2 (EMAIL, P1) -> RUNNING
+[2026-03-30 21:09:21] [INFO]  [Main] PulseQueue started; commands: status, pause, resume, quit
+[2026-03-30 21:09:21] [INFO]  [Worker 4] Job 4 (EMAIL, P1) -> RUNNING
+[2026-03-30 21:09:21] [INFO]  [Worker 3] Job 3 (EMAIL, P1) -> RUNNING
+[2026-03-30 21:09:22] [INFO]  [Worker 2] Job 2 (EMAIL, P1) -> DONE (362ms)
+[2026-03-30 21:09:22] [INFO]  [Worker 2] Job 10 (EXPORT, P5) -> RUNNING
+[2026-03-30 21:09:22] [INFO]  [Worker 3] Job 3 (EMAIL, P1) -> DONE (608ms)
+[2026-03-30 21:09:22] [INFO]  [Worker 3] Job 11 (EXPORT, P5) -> RUNNING
+[2026-03-30 21:09:22] [INFO]  [Worker 1] Job 1 (EMAIL, P1) -> DONE (759ms)
+[2026-03-30 21:09:22] [INFO]  [Worker 1] Job 12 (EXPORT, P5) -> RUNNING
+[2026-03-30 21:09:22] [INFO]  [Worker 4] Job 4 (EMAIL, P1) -> DONE (782ms)
+[2026-03-30 21:09:22] [INFO]  [Worker 4] Job 6 (REPORT, P3) -> RUNNING
+[2026-03-30 21:09:22] [INFO]  [Worker 2] Job 10 (EXPORT, P5) -> DONE (602ms)
+[2026-03-30 21:09:22] [INFO]  [Worker 2] Job 7 (REPORT, P3) -> RUNNING
+[2026-03-30 21:09:22] [INFO]  [Worker 4] Job 6 (REPORT, P3) -> DONE (355ms)
+[2026-03-30 21:09:22] [INFO]  [Worker 4] Job 16 (REPORT, P4) -> RUNNING
+[2026-03-30 21:09:22] [INFO]  [Worker 1] Job 12 (EXPORT, P5) -> DONE (383ms)
+[2026-03-30 21:09:22] [INFO]  [Worker 1] Job 8 (REPORT, P3) -> RUNNING
+[2026-03-30 21:09:23] [INFO]  [Worker 3] Job 11 (EXPORT, P5) -> DONE (650ms)
+[2026-03-30 21:09:23] [INFO]  [Worker 3] Job 9 (REPORT, P3) -> RUNNING
+[2026-03-30 21:09:23] [WARN]  [Worker 2] Job 7 (REPORT, P3) -> FAILED (retry 1/2)
+[2026-03-30 21:09:23] [INFO]  [Worker 2] Job 7 (REPORT, P3) -> RUNNING
+[2026-03-30 21:09:23] [INFO]  [Worker 2] Job 7 (REPORT, P3) -> DONE (294ms)
+[2026-03-30 21:09:23] [INFO]  [Worker 2] Job 13 (NOTIFY, P2) -> RUNNING
+[2026-03-30 21:09:23] [INFO]  [Worker 1] Job 8 (REPORT, P3) -> DONE (723ms)
+[2026-03-30 21:09:23] [INFO]  [Worker 1] Job 14 (NOTIFY, P2) -> RUNNING
+[2026-03-30 21:09:23] [INFO]  [Worker 4] Job 16 (REPORT, P4) -> DONE (732ms)
+[2026-03-30 21:09:23] [INFO]  [Worker 4] Job 15 (NOTIFY, P2) -> RUNNING
+[2026-03-30 21:09:23] [INFO]  [Worker 3] Job 9 (REPORT, P3) -> DONE (650ms)
+[2026-03-30 21:09:23] [INFO]  [Worker 3] Job 5 (EMAIL, P1) -> RUNNING
+[2026-03-30 21:09:23] [INFO]  [Worker 2] Job 13 (NOTIFY, P2) -> DONE (232ms)
+[2026-03-30 21:09:23] [INFO]  [Worker 2] Job 17 (EXPORT, P5) -> RUNNING
+[2026-03-30 21:09:24] [INFO]  [Worker 2] Job 17 (EXPORT, P5) -> DONE (257ms)
+[2026-03-30 21:09:24] [INFO]  [Worker 3] Job 5 (EMAIL, P1) -> DONE (544ms)
+[2026-03-30 21:09:24] [INFO]  [Main] Queue depth: 0, DONE: 16, FAILED: 0
+[2026-03-30 21:09:24] [INFO]  [Main] Shutdown requested
+[2026-03-30 21:09:24] [WARN]  [Worker 1] Job 14 (NOTIFY, P2) -> FAILED (retry 1/3)
+[2026-03-30 21:09:24] [INFO]  [Worker 1] Job 14 (NOTIFY, P2) -> RUNNING
+[2026-03-30 21:09:24] [INFO]  [Worker 4] Job 15 (NOTIFY, P2) -> DONE (753ms)
+[2026-03-30 21:09:25] [INFO]  [Worker 1] Job 14 (NOTIFY, P2) -> DONE (794ms)
